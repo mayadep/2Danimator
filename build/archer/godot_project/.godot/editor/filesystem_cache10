@@ -1,0 +1,7 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1796039994
+character_frames.tres::SpriteFrames::-1::1796039956::0::1::::<><><>0<>0<><>::res://assets/spritesheet.png
+demo.gd::GDScript::7026092878711644634::1796039956::0::1::::<>Node2D<><>0<>0<><>::
+demo.tscn::PackedScene::-1::1796039956::0::1::::<><><>0<>0<><>::res://demo.gd<>res://character_frames.tres
+::res://assets/::1796039956
+spritesheet.png::CompressedTexture2D::7169601273058984665::1796039956::1796039997::1::::<><><>0<>0<>44132c4cd3da15536f76fd553e2f6ab0<>res://.godot/imported/spritesheet.png-76e0b916bc20d45ac6900db6e21d8a9e.ctex::
